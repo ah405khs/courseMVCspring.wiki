@@ -15,5 +15,3 @@ select division,sum(credit) from registedcourse group by division
 
 2. 수강신청을 하고 수강신청한 과목을 보여주기 위해 또 다른 db생성(newapply)
 
-수강신청을 할때 db를 불러오는 것은 되지만 insert를 할때 jsp에서 바로 해주는것이 아닌 controller에서 하드 코딩을 해서
-집어 넣었다. ( ID의존성 주입이 안됨.)
